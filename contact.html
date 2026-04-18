@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Inscription My Teams</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f4f7fb;
+}
+
+.container{
+max-width:800px;
+margin:auto;
+padding:20px;
+}
+
+form{
+background:white;
+padding:20px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+h2{text-align:center;}
+h3{margin-top:25px;}
+
+input,select,textarea{
+width:100%;
+padding:12px;
+margin-bottom:12px;
+border-radius:10px;
+border:1px solid #ccc;
+font-size:14px;
+}
+
+button{
+background:#1f4fd8;
+color:white;
+border:none;
+padding:14px;
+border-radius:10px;
+font-weight:bold;
+width:100%;
+cursor:pointer;
+font-size:16px;
+}
+
+.checkbox-group label{
+display:block;
+margin-bottom:6px;
+}
+
+.payment-box{
+background:#eef2ff;
+padding:15px;
+border-radius:12px;
+margin-bottom:15px;
+font-size:14px;
+}
+
+.small{
+font-size:12px;
+color:#666;
+margin-top:-8px;
+margin-bottom:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Formulaire d'inscription My Teams</h2>
+
+<form action="https://formsubmit.co/myteamsmadagascar@gmail.com" method="POST" enctype="multipart/form-data">
+
+<!-- CONFIG -->
+<input type="hidden" name="_captcha" value="false">
+
+<input type="hidden" name="_next" value="https://myteams-madagascar.com/merci.html">
+
+<input type="hidden" name="_subject" value="Nouvelle inscription My Teams">
+
+<input type="hidden" name="_autoresponse" value="Merci pour votre inscription My Teams. Nous vous contacterons rapidement.">
+
+<!-- PROFIL -->
+<h3>1. Profil</h3>
+
+<select name="Profil" required>
+<option value="">Vous êtes :</option>
+<option>Parent / Tuteur</option>
+<option>Élève</option>
+</select>
+
+<!-- COORDONNÉES -->
+<h3>2. Coordonnées</h3>
+
+<input type="text" name="Nom" placeholder="Nom & prénom" required>
+<input type="tel" name="Téléphone" placeholder="Téléphone / WhatsApp" required>
+<input type="email" name="Email" placeholder="Email (confirmation)">
+
+<!-- CIN -->
+<h3>3. CIN (facultatif)</h3>
+
+<input type="text" name="CIN" placeholder="Numéro CIN">
+<input type="text" name="CIN_Delivre" placeholder="Délivré le">
+<input type="text" name="CIN_Lieu" placeholder="Fait à">
+
+<label>Photo CIN (facultatif)</label>
+<input type="file" name="Photo_CIN" accept="image/*">
+
+<!-- ENFANTS -->
+<h3>4. Enfants</h3>
+
+<input type="number" name="Nombre_enfants" placeholder="Nombre d'enfants" required>
+
+<textarea name="Enfants_details" placeholder="Nom + âge de chaque élève (ex: Anna 7 ans, Lucas 12 ans)" required></textarea>
+
+<label>Photo élève</label>
+<input type="file" name="Photo_eleve" accept="image/*">
+
+<!-- ACTIVITÉS -->
+<h3>5. Activités</h3>
+
+<div class="checkbox-group">
+
+<label><input type="checkbox" name="Activites[]" value="Football"> Football</label>
+<label><input type="checkbox" name="Activites[]" value="Danse"> Danse</label>
+<label><input type="checkbox" name="Activites[]" value="Cinéma"> Cinéma</label>
+<label><input type="checkbox" name="Activites[]" value="Musique"> Musique</label>
+<label><input type="checkbox" name="Activites[]" value="Cuisine"> Cuisine & pâtisserie</label>
+<label><input type="checkbox" name="Activites[]" value="Kabary"> Kabary</label>
+<label><input type="checkbox" name="Activites[]" value="Soutien scolaire"> Soutien scolaire</label>
+<label><input type="checkbox" name="Activites[]" value="Éducation civique biblique"> Éducation civique biblique</label>
+
+<label><b>Beauté & Bien-être (17-35 ans)</b></label>
+<label><input type="checkbox" name="Activites[]" value="Onglerie"> Onglerie</label>
+<label><input type="checkbox" name="Activites[]" value="Massage"> Massage relaxant</label>
+<label><input type="checkbox" name="Activites[]" value="Coiffure"> Coiffure</label>
+<label><input type="checkbox" name="Activites[]" value="Maquillage"> Maquillage</label>
+
+<label><input type="checkbox" name="Activites[]" value="Autre"> Autre</label>
+
+</div>
+
+<input type="text" name="Autre_activite" placeholder="Précisez si autre">
+
+<!-- FORMULE -->
+<h3>6. Formule</h3>
+
+<select name="Formule" required>
+<option value="">Choisir</option>
+<option>Annuel</option>
+<option>Mensuel</option>
+<option>Vacances</option>
+<option>Hebdomadaire</option>
+<option>2 semaines</option>
+<option>Journalier</option>
+</select>
+
+<!-- INFOS -->
+<h3>7. Informations importantes</h3>
+
+<input type="text" name="Urgence" placeholder="Contact urgence">
+
+<select name="Allergie">
+<option value="">Allergie alimentaire ?</option>
+<option>Aucune</option>
+<option>Oui</option>
+</select>
+
+<textarea name="Allergie_details" placeholder="Détails allergie"></textarea>
+
+<select name="Comportement">
+<option value="">Comportement général</option>
+<option>Calme</option>
+<option>Dynamique</option>
+<option>Très actif</option>
+<option>Timide</option>
+<option>Autre</option>
+</select>
+
+<!-- PAIEMENT -->
+<h3>8. Paiement</h3>
+
+<select name="Mode_paiement" required>
+<option value="">Mode de paiement</option>
+<option>Mvola</option>
+<option>Orange Money</option>
+<option>Airtel Money</option>
+</select>
+
+<div class="payment-box">
+<b>Paiement au nom de :</b> Naomi Nisi FINIAVANA<br><br>
+Mvola : 038 19 191 34<br>
+Orange Money : 032 60 964 49<br>
+Airtel Money : 033 29 430 07<br><br>
+⚠️ Joignez le reçu après paiement
+</div>
+
+<label>Reçu de paiement *</label>
+<input type="file" name="Recu" accept="image/*" required>
+
+<textarea name="Paiement_details" placeholder="Montant envoyé / reste à payer / date"></textarea>
+
+<button type="submit">Valider l'inscription</button>
+
+</form>
+
+</div>
+
+</body>
+</html>
